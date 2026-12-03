@@ -1,0 +1,196 @@
+[
+  {
+    "slug": "photocopy",
+    "name": "Photocopy",
+    "heading": "Photocopy Services",
+    "summary": "Quality photocopying services for documents and other materials.",
+    "intro": "We provide fast, clear and affordable photocopying services for individuals, students and businesses.",
+    "displayOrder": 0,
+    "offerings": [
+      {
+        "title": "Black & White Photocopy",
+        "description": "High-quality black and white photocopying for documents, notes, forms and other materials."
+      },
+      {
+        "title": "Colour Photocopy",
+        "description": "Get clear and vibrant colour copies for presentations, certificates, brochures and documents."
+      },
+      {
+        "title": "Single-Sided Photocopy",
+        "description": "Photocopy documents on one side of the paper for simple and affordable document reproduction."
+      },
+      {
+        "title": "Double-Sided Photocopy",
+        "description": "Save paper by photocopying your documents on both sides of the paper."
+      },
+      {
+        "title": "Bulk Photocopying",
+        "description": "We handle large quantities of documents efficiently for schools, businesses and organizations."
+      },
+      {
+        "title": "Document Photocopying",
+        "description": "Photocopy reports, assignments, applications, forms and other important documents."
+      },
+      {
+        "title": "ID & Passport Copying",
+        "description": "Quick and clear copies of identification documents and passport pages."
+      },
+      {
+        "title": "Notes & Booklets",
+        "description": "Photocopy learning materials, notes and booklets for students and institutions."
+      }
+    ]
+  },
+  {
+    "slug": "printing",
+    "name": "Printing",
+    "heading": "Printing Services",
+    "summary": "Professional black & white and colour printing services.",
+    "intro": "We provide professional and high-quality printing services for personal, academic and business needs.",
+    "displayOrder": 1,
+    "offerings": [
+      {
+        "title": "Black & White Printing",
+        "description": "Affordable black and white printing for documents, assignments, reports and notes."
+      },
+      {
+        "title": "Colour Printing",
+        "description": "High-quality colour printing for documents, presentations, brochures and other materials."
+      },
+      {
+        "title": "Document Printing",
+        "description": "Print CVs, letters, reports, applications, forms and other important documents."
+      },
+      {
+        "title": "Photo Printing",
+        "description": "Print your favourite photographs in clear and high-quality formats."
+      },
+      {
+        "title": "Poster Printing",
+        "description": "Professional printing of posters for businesses, events, schools and organizations."
+      },
+      {
+        "title": "Business Card Printing",
+        "description": "Quality business cards to help you promote your business professionally."
+      },
+      {
+        "title": "Brochure Printing",
+        "description": "Attractive brochures for marketing, businesses, organizations and events."
+      },
+      {
+        "title": "Bulk Printing",
+        "description": "Large-volume printing for schools, businesses and organizations."
+      }
+    ]
+  },
+  {
+    "slug": "scanning",
+    "name": "Scanning",
+    "heading": "Scanning Services",
+    "summary": "Fast and reliable document scanning services.",
+    "intro": "We provide fast and reliable document scanning services for personal, academic and business needs.",
+    "displayOrder": 2,
+    "offerings": [
+      {
+        "title": "Document Scanning",
+        "description": "Convert your physical documents into digital files for easy storage and sharing."
+      },
+      {
+        "title": "Photo Scanning",
+        "description": "Convert physical photographs into digital images for safe storage."
+      },
+      {
+        "title": "Certificate Scanning",
+        "description": "Scan certificates and other important documents into high-quality digital files."
+      },
+      {
+        "title": "ID & Passport Scanning",
+        "description": "Clear digital scans of identification documents and passport pages."
+      },
+      {
+        "title": "PDF Scanning",
+        "description": "Scan documents and save them in convenient PDF format."
+      },
+      {
+        "title": "Bulk Document Scanning",
+        "description": "Scan large quantities of documents quickly and efficiently."
+      },
+      {
+        "title": "Digital File Conversion",
+        "description": "Convert physical documents into digital files that can be stored and shared."
+      },
+      {
+        "title": "Email Scanning Service",
+        "description": "Have your scanned documents prepared digitally for convenient electronic sharing."
+      }
+    ]
+  },
+  {
+    "slug": "binding",
+    "name": "Binding",
+    "heading": "Binding Services",
+    "summary": "Professional document binding for reports and projects.",
+    "intro": "We provide neat and professional document binding services for students, businesses and organizations.",
+    "displayOrder": 3,
+    "offerings": [
+      {
+        "title": "Spiral Binding",
+        "description": "Neat and durable spiral binding for assignments, reports and projects."
+      },
+      {
+        "title": "Comb Binding",
+        "description": "Professional comb binding for reports, documents and academic projects."
+      },
+      {
+        "title": "Thermal Binding",
+        "description": "Give your documents a clean and professional book-like appearance."
+      },
+      {
+        "title": "Hard Cover Binding",
+        "description": "Strong and durable hard cover binding for important reports and projects."
+      }
+    ]
+  },
+  {
+    "slug": "lamination",
+    "name": "Lamination",
+    "heading": "Lamination Services",
+    "summary": "Protect your important documents with quality lamination.",
+    "intro": "Protect your important documents from water, dirt, tearing and everyday wear with our professional lamination services.",
+    "displayOrder": 4,
+    "offerings": [
+      {
+        "title": "Document Lamination",
+        "description": "Protect certificates, documents and important papers with quality lamination."
+      },
+      {
+        "title": "ID Card Lamination",
+        "description": "Durable lamination for identification cards and other small documents."
+      },
+      {
+        "title": "Certificate Lamination",
+        "description": "Protect certificates and academic documents from damage and moisture."
+      },
+      {
+        "title": "Photo Lamination",
+        "description": "Preserve photographs by giving them an additional protective layer."
+      },
+      {
+        "title": "Menu Lamination",
+        "description": "Durable laminated menus suitable for restaurants and other businesses."
+      },
+      {
+        "title": "Poster Lamination",
+        "description": "Protect posters and promotional materials for longer-lasting use."
+      },
+      {
+        "title": "Small Size Lamination",
+        "description": "Lamination for small documents, cards and photographs."
+      },
+      {
+        "title": "Large Size Lamination",
+        "description": "Lamination for larger documents, posters and other printed materials."
+      }
+    ]
+  }
+]
