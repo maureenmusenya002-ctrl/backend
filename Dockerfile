@@ -1,10 +1,10 @@
-# Stage 1: Build the Spring Boot JAR using JDK 19
+# Stage 1: Build the Spring Boot JAR with Java 19 and Maven
 FROM eclipse-temurin:19-jdk AS build
 WORKDIR /app
-COPY pom.xml mvnw .
-COPY .mvn .mvn
+RUN apt-get update && apt-get install -y --no-install-recommends maven && rm -rf /var/lib/apt/lists/*
+COPY pom.xml .
 COPY src ./src
-RUN chmod +x ./mvnw && ./mvnw -q -DskipTests package
+RUN mvn -q -DskipTests package
 
 # Stage 2: Run the JAR using JRE 19
 FROM eclipse-temurin:19-jre
